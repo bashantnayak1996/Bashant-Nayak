@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="Official personal website of Bashant Nayak — journalism, media, business and lifelong learning.">
+  <title>Bashant Nayak | Journalist • Media • Business</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b1220;--panel:#111c2e;--text:#eef3fb;--muted:#a9b7ca;--gold:#d9b46a;--line:rgba(255,255,255,.11)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(11,18,32,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:700;letter-spacing:.04em}.brand span{color:var(--gold)}
+    .navlinks{display:flex;gap:25px;color:var(--muted);font-size:.9rem}.navlinks a:hover{color:var(--gold)}
+    .hero{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:64px;padding:76px 0 88px;min-height:650px}
+    .eyebrow{color:var(--gold);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+    h1,h2,h3{line-height:1.15}h1{font:800 clamp(3rem,7vw,5.5rem)/1.04 "Playfair Display",serif;margin:18px 0}
+    h1 span{color:var(--gold)}.lead{color:var(--muted);font-size:1.08rem;max-width:570px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{padding:12px 20px;border-radius:7px;border:1px solid var(--gold);font-weight:700;font-size:.9rem}
+    .btn.primary{background:var(--gold);color:#101827}.btn.secondary{color:var(--text)}
+    .photo-frame{position:relative;max-width:470px;margin-left:auto}.photo-frame:before{content:"";position:absolute;inset:22px -18px -18px 22px;border:1px solid var(--gold);border-radius:16px}
+    .photo-frame img{position:relative;width:100%;display:block;aspect-ratio:1/1.08;object-fit:cover;object-position:center 25%;border-radius:14px;box-shadow:0 25px 70px #0008}
+    section{padding:78px 0;border-top:1px solid var(--line)}.section-head{max-width:650px;margin-bottom:35px}
+    h2{font:700 clamp(2rem,4vw,3rem) "Playfair Display",serif;margin:10px 0 14px}.muted{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:25px}
+    .number{color:var(--gold);font-size:.78rem;letter-spacing:.12em;font-weight:700}.card h3{font:700 1.35rem "Playfair Display",serif;margin:12px 0}
+    .about{display:grid;grid-template-columns:.72fr 1.28fr;gap:55px;align-items:center}.formal{width:100%;max-width:330px;border-radius:12px;display:block;margin:auto;box-shadow:0 20px 55px #0007}
+    .pillrow{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}.pill{border:1px solid var(--line);color:#cbd6e5;border-radius:50px;padding:7px 12px;font-size:.82rem}
+    .contact{background:linear-gradient(135deg,#14233a,#101827);border:1px solid var(--line);padding:36px;border-radius:14px;display:flex;justify-content:space-between;align-items:center;gap:25px}
+    footer{padding:28px 0;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){.navlinks{gap:12px;font-size:.78rem}.hero{grid-template-columns:1fr;gap:40px;padding:55px 0}.photo-frame{margin:0 auto;width:min(100%,420px)}.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr;gap:30px}.formal{max-width:270px}.contact{display:block}.contact .btn{display:inline-block;margin-top:15px}}
+    @media(max-width:420px){.navlinks a:nth-child(2){display:none}.wrap{width:calc(100% - 30px)}}
+  </style>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="brand" href="#home">BASHANT <span>NAYAK</span></a>
+  <div class="navlinks"><a href="#about">About</a><a href="#work">Focus</a><a href="#learning">Learning</a><a href="#contact">Contact</a></div>
+</nav></header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Journalism · Media · Business</div>
+      <h1>Bashant<br><span>Nayak.</span></h1>
+      <p class="lead">A journalist and media enthusiast with an entrepreneurial mindset — committed to credible storytelling, meaningful communication and continuous learning.</p>
+      <div class="actions"><a class="btn primary" href="#about">Discover my journey</a><a class="btn secondary" href="#contact">Get in touch</a></div>
+    </div>
+    <div class="photo-frame"><img src="assets/bashant-nayak-portrait.png" alt="Bashant Nayak"></div>
+  </div>
+
+  <section id="about"><div class="wrap about">
+    <div><img class="formal" src="assets/bashant-nayak-formal.png" alt="Bashant Nayak — formal portrait"></div>
+    <div>
+      <div class="eyebrow">A little about me</div><h2>Curious by nature.<br>Driven by purpose.</h2>
+      <p class="muted">I am Bashant Nayak, working at the intersection of journalism, digital media and business. I value responsible journalism, clear communication and ideas that can create practical impact in the community.</p>
+      <p class="muted">My work and interests bring together news publishing, digital platforms, entrepreneurship and ongoing study. I believe strong work comes from curiosity, integrity and the willingness to keep improving.</p>
+      <div class="pillrow"><span class="pill">Journalism</span><span class="pill">Digital Media</span><span class="pill">Entrepreneurship</span><span class="pill">Lifelong Learning</span></div>
+    </div>
+  </div></section>
+
+  <section id="work"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">What I do</div><h2>Areas of focus</h2><p class="muted">A practical mix of media work, digital skills and business thinking.</p></div>
+    <div class="grid">
+      <article class="card"><div class="number">01 / JOURNALISM</div><h3>News & Storytelling</h3><p class="muted">Focused on informative, fact-conscious reporting, public-interest stories and responsible digital news publishing.</p></article>
+      <article class="card"><div class="number">02 / DIGITAL MEDIA</div><h3>Media & Technology</h3><p class="muted">Interested in building useful online platforms, strengthening digital communication and using technology to improve media workflows.</p></article>
+      <article class="card"><div class="number">03 / BUSINESS</div><h3>Business & Enterprise</h3><p class="muted">Exploring practical business opportunities, customer-focused services and sustainable ways to turn ideas into value.</p></article>
+    </div>
+  </div></section>
+
+  <section id="learning"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Always learning</div><h2>Study. Skills. Growth.</h2>
+      <p class="muted">Learning is an ongoing part of my journey. I aim to keep developing knowledge and practical skills in communication, journalism, business and digital technology.</p>
+    </div>
+    <div class="card"><h3>Knowledge with practical purpose</h3><p class="muted">This section can be expanded with verified details about your education, institution, qualifications, courses and achievements once you provide them.</p></div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="contact"><div><div class="eyebrow">Let’s connect</div><h2 style="margin-bottom:8px">Have an idea or a story?</h2><p class="muted" style="margin:0">For media, professional and business enquiries, get in touch.</p></div>
+      <a class="btn primary" href="https://github.com/bashantnayak1996">GitHub Profile ↗</a>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Bashant Nayak. All rights reserved.</span><span>Journalism · Media · Business · Learning</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
